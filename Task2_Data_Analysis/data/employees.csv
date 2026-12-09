@@ -1,0 +1,12 @@
+
+EmployeeID,Name,Department,Age,Salary,Experience,Attrition
+1,Arun,IT,25,35000,2,No
+2,Priya,HR,28,42000,4,No
+3,Rahul,IT,30,55000,6,Yes
+4,Divya,Sales,26,32000,3,No
+5,Kiran,Finance,35,65000,10,No
+6,Meena,HR,24,30000,1,Yes
+7,Suresh,IT,32,60000,8,No
+8,Anitha,Sales,29,45000,5,Yes
+9,Vijay,Finance,31,58000,7,No
+10,Swathi,IT,27,40000,3,No
