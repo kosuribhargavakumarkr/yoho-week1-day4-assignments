@@ -1,6 +1,9 @@
 # Yoho Week 1 - Day 4 Assignments
 
-This repository contains my Python training assignments.
+This repository contains my Python and Data Analysis training work.
 
 ## Task 1
-Matplotlib charts using employee salary data.
+Created four Matplotlib charts using employee salary data.
+
+## Task 2
+Practising Git branching, merging and conflict resolution.
